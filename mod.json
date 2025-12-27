@@ -1,8 +1,8 @@
 {
-	"name": "ai-assist",
-	"version": "0.1.0",
-	"label": "AI Assist",
-	"url": "",
-	"description": "Injects AI advice and automation during gameplay. Hot-reloadable.",
-	"dependencies": ["0ad"]
+  "name": "0aid",
+  "version": "0.1.0",
+  "label": "0aid",
+  "url": "",
+  "description": "Injects AI advice and automation during gameplay. Hot-reloadable.",
+  "dependencies": ["0ad"]
 }

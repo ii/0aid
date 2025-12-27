@@ -1,0 +1,8 @@
+{
+	"name": "zeroab",
+	"version": "0.1.0",
+	"label": "Zero AI Button",
+	"url": "",
+	"description": "Toggle button for 0aid mod. Survives 0aid crashes so you can re-enable.",
+	"dependencies": ["0ad"]
+}
